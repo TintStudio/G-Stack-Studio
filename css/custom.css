@@ -425,3 +425,8 @@ body.light-theme #mobile-menu-drawer a[class*="text-sky-400"] {
 body.light-theme #mobile-menu-drawer a[class*="text-amber"] {
   color: #b45309 !important;
 }
+
+/* Founder Deal nav link */
+body.light-theme header nav a[href="founder-offer.html"][class*="emerald"][class*="font-semibold"] { color: #059669 !important; }
+body.light-theme header nav a[href="founder-offer.html"][class*="emerald"][class*="font-semibold"]:hover { color: #047857 !important; }
+body.light-theme #mobile-menu-drawer a[href="founder-offer.html"][class*="emerald"] { color: #059669 !important; font-weight: 600; }

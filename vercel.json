@@ -3,11 +3,51 @@
   "cleanUrls": true,
   "trailingSlash": false,
   "redirects": [
-    { "source": "/reseller", "destination": "/trusted-reseller", "permanent": true },
-    { "source": "/lifetime", "destination": "/lifetime-deals", "permanent": true },
-    { "source": "/deals", "destination": "/lifetime-deals", "permanent": true },
-    { "source": "/partner", "destination": "/reseller-program", "permanent": true },
-    { "source": "/partners", "destination": "/reseller-program", "permanent": true }
+    {
+      "source": "/blog/google-entity-stacking",
+      "destination": "/blog-post",
+      "permanent": true
+    },
+    {
+      "source": "/blog/the-ultimate-guide-to-google-entity-stacking",
+      "destination": "/blog-post",
+      "permanent": true
+    },
+    {
+      "source": "/reseller",
+      "destination": "/trusted-reseller",
+      "permanent": true
+    },
+    {
+      "source": "/lifetime",
+      "destination": "/lifetime-deals",
+      "permanent": true
+    },
+    {
+      "source": "/deals",
+      "destination": "/lifetime-deals",
+      "permanent": true
+    },
+    {
+      "source": "/partner",
+      "destination": "/reseller-program",
+      "permanent": true
+    },
+    {
+      "source": "/partners",
+      "destination": "/reseller-program",
+      "permanent": true
+    },
+    {
+      "source": "/founder",
+      "destination": "/founder-offer",
+      "permanent": true
+    },
+    {
+      "source": "/founders",
+      "destination": "/founder-offer",
+      "permanent": true
+    }
   ],
   "headers": [
     {
@@ -34,7 +74,10 @@
     {
       "source": "/(trusted-reseller|trusted-reseller.html|reseller|reseller.html|api/.*)",
       "headers": [
-        { "key": "X-Robots-Tag", "value": "noindex, nofollow, noarchive" }
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow, noarchive"
+        }
       ]
     }
   ]
