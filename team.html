@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meet the Team | G-Stack Studio</title>
+  <meta name="description" content="Meet the founder behind G-Stack Studio, the desktop automation engine built to turn hours of manual Google and cloud stacking into minutes.">
+  <meta name="keywords" content="About G-Stack Studio, local SEO automation software, Google authority stacking software company">
+  <link rel="canonical" href="https://gstackstudio.com/team">
+  
+  <meta property="og:title" content="About G-Stack Studio | Our Mission &amp; Engineering">
+  <meta property="og:description" content="Empowering SEO agencies and local consultants with high-speed, client-side entity automation.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://gstackstudio.com/team">
+  <meta property="og:image" content="https://gstackstudio.com/img/og.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://gstackstudio.com/img/og.jpg">
+
+  <link rel="icon" type="image/png" href="img/favicon.png">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              400: '#38bdf8',
+              500: '#0ea5e9',
+              600: '#0284c7',
+              700: '#0369a1',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link rel="stylesheet" href="css/custom.css">
+</head>
+<body class="light-theme bg-[#09090b] text-zinc-100 min-h-screen relative selection:bg-sky-500/30 selection:text-white">
+
+  <!-- Ambient Glow -->
+  <div class="ambient-glow ambient-blue w-[500px] h-[500px] -top-32 left-1/4"></div>
+  <div class="ambient-glow ambient-cyan w-[400px] h-[400px] top-[1000px] right-10"></div>
+  <div class="absolute inset-0 bg-grid-pattern pointer-events-none opacity-40"></div>
+
+    <!-- ==================== HEADER NAVBAR ==================== -->
+  <header class="sticky top-0 z-50 backdrop-blur-xl bg-[#09090b]/85 border-b border-white/5">
+    <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20 gap-3">
+        
+        <a href="index.html" class="flex items-center gap-2.5 sm:gap-3 group shrink-0">
+          <img src="img/logo.png" alt="G-Stack Studio Logo" class="w-9 h-9 sm:w-10 sm:h-10 rounded-xl object-contain shrink-0" width="40" height="40">
+          <div class="flex flex-col whitespace-nowrap">
+            <div class="flex items-center gap-1.5 leading-none">
+              <span class="text-lg sm:text-xl font-bold tracking-tight text-white whitespace-nowrap">
+                G-Stack <span class="text-sky-400 font-extrabold">Studio</span>
+              </span>
+              <span class="text-[9px] font-mono uppercase bg-sky-500/10 text-sky-400 px-1.5 py-0.5 rounded-full border border-sky-500/20 font-semibold hidden sm:inline-block">v1.0</span>
+            </div>
+            <span class="text-[9px] tracking-wider text-zinc-400 uppercase font-medium mt-1 hidden 2xl:inline-block">About Our Mission</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden xl:flex items-center gap-6 text-[15px] font-medium text-zinc-300">
+          <a href="index.html" class="whitespace-nowrap hover:text-sky-400 transition-colors">Home</a>
+          <a href="features.html" class="whitespace-nowrap hover:text-sky-400 transition-colors">Features</a>
+          <a href="agency-tools.html" class="whitespace-nowrap hover:text-sky-400 transition-colors">Who It's For</a>
+          <a href="pricing.html" class="whitespace-nowrap hover:text-sky-400 transition-colors">Pricing</a>
+          <a href="pricing.html#compare" class="whitespace-nowrap hover:text-sky-400 transition-colors">Comparison</a>
+          <a href="index.html#case-study" class="whitespace-nowrap hover:text-sky-400 transition-colors">Case Study</a>
+          <a href="about.html" class="whitespace-nowrap hover:text-sky-400 transition-colors">About</a>
+          <a href="team.html" class="whitespace-nowrap hover:text-sky-400 transition-colors">Meet the Team</a>
+          <a href="contact.html" class="whitespace-nowrap hover:text-sky-400 transition-colors">Contact Us</a>
+        </nav>
+
+        <div class="hidden md:flex items-center gap-2.5 xl:gap-3 shrink-0">
+          <a data-link="youtube" href="https://www.youtube.com/@gstackstudio" target="_blank" rel="noopener" class="p-2 text-zinc-400 hover:text-red-500 hover:bg-red-500/10 rounded-lg transition-colors shrink-0 flex items-center gap-1.5 text-xs xl:text-sm font-medium" title="Watch Tutorials on YouTube" aria-label="YouTube Channel">
+            <i data-lucide="play-circle" class="w-4 h-4 text-red-500 shrink-0"></i>
+            <span class="hidden 2xl:inline">YouTube</span>
+          </a>
+        </div>
+
+        <button id="mobile-menu-btn" class="xl:hidden p-2 text-zinc-400 hover:text-white shrink-0" aria-label="Toggle menu">
+          <i data-lucide="menu" class="w-6 h-6"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div id="mobile-menu-backdrop" class="fixed inset-0 bg-black/70 backdrop-blur-sm z-50 hidden transition-opacity"></div>
+  <div id="mobile-menu-drawer" class="fixed top-0 right-0 bottom-0 w-80 bg-[#121217] border-l border-zinc-800 z-50 p-6 flex flex-col justify-between transform translate-x-full transition-transform duration-300 ease-in-out">
+    <div>
+      <div class="flex items-center justify-between pb-6 border-b border-zinc-800">
+        <div class="flex items-center gap-2">
+          <img src="img/logo.png" alt="G-Stack Studio Logo" class="w-6 h-6 object-contain" width="64" height="64">
+          <span class="font-bold text-white text-lg">G-Stack Studio</span>
+        </div>
+        <button id="mobile-menu-close" class="text-zinc-400 hover:text-white" aria-label="Close menu">
+          <i data-lucide="x" class="w-6 h-6"></i>
+        </button>
+      </div>
+      <div class="flex flex-col gap-3 mt-6 text-sm font-medium">
+        <a href="index.html" class="text-zinc-300 hover:text-sky-400 py-1.5">Home</a>
+        <a href="features.html" class="text-zinc-300 hover:text-sky-400 py-1.5">Features</a>
+        <a href="agency-tools.html" class="text-zinc-300 hover:text-sky-400 py-1.5">Who It's For</a>
+        <a href="pricing.html" class="text-zinc-300 hover:text-sky-400 py-1.5">Pricing</a>
+        <a href="pricing.html#compare" class="text-zinc-300 hover:text-sky-400 py-1.5">Comparison</a>
+        <a href="index.html#case-study" class="text-zinc-300 hover:text-sky-400 py-1.5">Case Study</a>
+        <a href="about.html" class="text-zinc-300 hover:text-sky-400 py-1.5">About</a>
+        <a href="team.html" class="text-zinc-300 hover:text-sky-400 py-1.5">Meet the Team</a>
+        <a href="contact.html" class="text-zinc-300 hover:text-sky-400 py-1.5">Contact Us</a>
+      </div>
+    </div>
+    <div class="pt-6 border-t border-zinc-800">
+      <a href="pricing.html" class="btn-glow-primary w-full py-3 rounded-xl text-center text-sm font-semibold text-white block">
+        Get Your Unfair SEO Advantage
+      </a>
+    </div>
+  </div>
+
+    <main class="py-16 md:py-24">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mx-auto text-center">
+        <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-sky-500/10 border border-sky-500/20 text-sky-400 text-xs font-semibold uppercase tracking-wider">
+          Meet the Team
+        </span>
+        <h1 class="mt-6 text-4xl sm:text-6xl font-extrabold tracking-tight leading-tight">
+          Built by Someone Who <span class="text-sky-500">Did the Manual Work.</span>
+        </h1>
+        <p class="mt-6 text-lg text-zinc-300 leading-relaxed">
+          G-Stack Studio was not designed in a boardroom. It was built out of real frustration with spending hours clicking through folders, documents, sheets and cloud dashboards for every single client.
+        </p>
+      </div>
+
+      <!-- Founder -->
+      <div class="mt-14 max-w-6xl mx-auto glass-panel rounded-3xl border border-zinc-800 overflow-hidden">
+        <div class="grid grid-cols-1 lg:grid-cols-5">
+          <div class="lg:col-span-3 p-8 sm:p-10 order-2 lg:order-1">
+            <div>
+            <p class="text-xs font-mono uppercase tracking-wider text-sky-400 font-bold">Founder &amp; Creator</p>
+            <h2 class="mt-2 text-3xl sm:text-4xl font-extrabold tracking-tight">Salman Razzaq</h2>
+            <p class="mt-4 text-zinc-300 leading-relaxed">
+              Salman is a local SEO practitioner who spent years building Google entity stacks and cloud websites by hand for agencies and local businesses. One proper stack could take four to eight hours of repetitive clicking &mdash; creating folders, writing documents, interlinking assets, setting permissions and compiling reports.
+            </p>
+            <p class="mt-4 text-zinc-300 leading-relaxed">
+              G-Stack Studio is the tool he wished existed: the same authority-building workflow, automated into minutes, running on your own computer and your own Google accounts, with white-label reports your clients can actually read.
+            </p>
+            <blockquote class="mt-6 border-l-4 border-sky-500 pl-4 text-lg font-bold tracking-tight">
+              Stop selling your time. <span class="text-sky-500">Start multiplying its value.</span>
+            </blockquote>
+            <div class="mt-6 flex flex-wrap justify-center sm:justify-start gap-3">
+              <a data-link="facebook" href="https://www.facebook.com/rana.salman.razzaq/" target="_blank" rel="noopener" class="px-5 py-2.5 rounded-xl font-semibold text-sm border border-zinc-300 hover:border-sky-400 hover:text-sky-500 transition-colors">Facebook</a>
+              <a data-link="linkedin" href="https://www.linkedin.com/in/salman-razzaq-9bb5251a5/" target="_blank" rel="noopener" class="px-5 py-2.5 rounded-xl font-semibold text-sm border border-zinc-300 hover:border-sky-400 hover:text-sky-500 transition-colors">LinkedIn</a>
+              <a data-link="youtube" href="https://www.youtube.com/@gstackstudio" target="_blank" rel="noopener" class="px-5 py-2.5 rounded-xl font-semibold text-sm border border-zinc-300 hover:border-sky-400 hover:text-sky-500 transition-colors">YouTube</a>
+              <a data-link="whatsapp" href="https://wa.me/923028981089" target="_blank" rel="noopener" class="px-5 py-2.5 rounded-xl font-semibold text-sm border border-zinc-300 hover:border-sky-400 hover:text-sky-500 transition-colors">WhatsApp</a>
+            </div>
+          </div>
+          </div>
+          <div class="lg:col-span-2 order-1 lg:order-2">
+            <img src="img/founder.png" alt="Salman Razzaq, Founder of G-Stack Studio" class="w-full h-80 lg:h-full object-contain object-bottom" width="900" height="900">
+          </div>
+        </div>
+      </div>
+
+      <!-- How we work -->
+      <div class="mt-16 max-w-5xl mx-auto">
+        <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-center">How We Work</h2>
+        <div class="mt-8 grid grid-cols-1 sm:grid-cols-3 gap-4">
+          <div class="rounded-3xl border border-zinc-200 bg-white/70 p-6">
+            <h3 class="text-lg font-extrabold tracking-tight">Practitioner First</h3>
+            <p class="mt-3 text-sm text-zinc-300 leading-relaxed">Every feature starts as a real agency task. If it does not save time on a real client build, it does not ship.</p>
+          </div>
+          <div class="rounded-3xl border border-zinc-200 bg-white/70 p-6">
+            <h3 class="text-lg font-extrabold tracking-tight">Your Accounts, Your Assets</h3>
+            <p class="mt-3 text-sm text-zinc-300 leading-relaxed">Stacks are built inside your own Gmail and cloud accounts. What you build stays yours &mdash; no hostage assets, no mystery servers.</p>
+          </div>
+          <div class="rounded-3xl border border-zinc-200 bg-white/70 p-6">
+            <h3 class="text-lg font-extrabold tracking-tight">No Fake Promises</h3>
+            <p class="mt-3 text-sm text-zinc-300 leading-relaxed">We sell automation and time saved, not guaranteed rankings. The work is real, the reports are real, the hours you get back are real.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- CTA -->
+      <div class="mt-16 max-w-4xl mx-auto text-center">
+        <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight">Want to See What It Builds?</h2>
+        <p class="mt-4 text-zinc-300 leading-relaxed">Watch the software in action, or talk to us directly about your agency workflow.</p>
+        <div class="mt-8 flex flex-wrap justify-center gap-4">
+          <a href="pricing.html" class="btn-glow-primary px-8 py-4 rounded-xl font-bold text-white text-sm inline-flex items-center gap-2">Get Your Unfair SEO Advantage</a>
+          <a href="contact.html" class="px-8 py-4 rounded-xl font-semibold text-zinc-300 hover:text-white bg-zinc-900/80 hover:bg-zinc-800 border border-zinc-700 text-sm inline-flex items-center gap-2">Contact Us</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="bg-[#070709] border-t border-zinc-800/80 py-16 text-zinc-400 text-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-8 mb-12">
+        <div>
+          <h4 class="text-white font-bold mb-4 text-xs uppercase tracking-wider font-mono">Product</h4>
+          <ul class="space-y-2.5 text-xs">
+            <li><a href="features.html" class="hover:text-white transition-colors">Features Overview</a></li>
+            <li><a href="google-stack.html" class="hover:text-white transition-colors">Google Stack Engine</a></li>
+            <li><a href="cloud-stacking.html" class="hover:text-white transition-colors">Cloud Stacking</a></li>
+            <li><a href="agency-tools.html" class="hover:text-white transition-colors">Agency Tools</a></li>
+            <li><a href="how-it-works.html" class="hover:text-white transition-colors">How It Works</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-white font-bold mb-4 text-xs uppercase tracking-wider font-mono">Resources</h4>
+          <ul class="space-y-2.5 text-xs">
+            <li><a href="blog.html" class="hover:text-white transition-colors">SEO &amp; Stacking Blog</a></li>
+            <li><a href="tutorials.html" class="hover:text-white transition-colors">Video Tutorials</a></li>
+            <li><a href="security.html" class="hover:text-white transition-colors">Security &amp; OAuth</a></li>
+            <li><a data-link="youtube" href="https://www.youtube.com/@gstackstudio" target="_blank" rel="noopener" class="hover:text-white transition-colors">Official YouTube</a></li>
+            <li><a data-link="whatsapp" href="https://wa.me/923028981089" target="_blank" rel="noopener" class="hover:text-white transition-colors">WhatsApp Support</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-white font-bold mb-4 text-xs uppercase tracking-wider font-mono">Commercial</h4>
+          <ul class="space-y-2.5 text-xs">
+            <li><a href="pricing.html" class="hover:text-white transition-colors">Monthly Subscriptions</a></li>
+            <li><a href="lifetime-deals.html" class="hover:text-white transition-colors">Lifetime Master Deals</a></li>
+            <li><a href="founder-offer.html" class="text-emerald-400 hover:text-emerald-300 transition-colors font-medium">Founder Deal</a></li>
+            <li><a href="reseller-program.html" class="text-amber-400 hover:text-amber-300 transition-colors font-medium">Reseller Program</a></li>
+            <li><a href="about.html" class="hover:text-white transition-colors text-sky-400 font-semibold">About Us</a></li>
+            <li><a href="contact.html" class="hover:text-white transition-colors">Contact Sales</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-white font-bold mb-4 text-xs uppercase tracking-wider font-mono">Legal &amp; Trust</h4>
+          <ul class="space-y-2.5 text-xs">
+            <li><a href="privacy.html" class="hover:text-white transition-colors">Privacy Policy</a></li>
+            <li><a href="terms.html" class="hover:text-white transition-colors">Terms of Service</a></li>
+            <li><a href="privacy.html#oauth" class="hover:text-white transition-colors">OAuth User Data Policy</a></li>
+            <li><a href="terms.html#refunds" class="hover:text-white transition-colors">30-Day Refund Policy</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pt-8 border-t border-zinc-800/60 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
+        <p>&copy; 2026 G-Stack Studio. All rights reserved. Windows desktop software for SEO agencies.</p>
+        <div class="flex items-center gap-2 text-zinc-500">
+          <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+          <span>Core Engineering: Active</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/links.js"></script>
+  <script src="js/pricing-data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
